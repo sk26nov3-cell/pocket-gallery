@@ -5,10 +5,17 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "splash": { "backgroundColor": "#F7F5F0" },
-    "android": { "package": "fi.student.pocketgallery" },
-    "ios": { "bundleIdentifier": "fi.student.pocketgallery" },
-    "plugins": ["expo-sqlite"]
+    
+    "android": {
+      "package": "fi.student.pocketgallery"
+    },
+    "ios": {
+      "bundleIdentifier": "fi.student.pocketgallery"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-status-bar",
+      "expo-font"
+    ]
   }
 }
